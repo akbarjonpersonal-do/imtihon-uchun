@@ -4,13 +4,13 @@
     <title>Vazifani tahrirlash</title>
 </head>
 <body>
-    <h1>✏️ "{{ task.title }}" ni tahrirlash</h1>
+    <h1> "{{ task.title }}" ni tahrirlash</h1>
     <form method="post">
         {% csrf_token %}
         {{ form.as_p }}
         <button type="submit">Yangilash</button>
     </form>
     <br>
-    <a href="{% url 'index' %}">⬅️ Orqaga</a>
+    <a href="{% url 'index' %}"> Orqaga</a>
 </body>
 </html>

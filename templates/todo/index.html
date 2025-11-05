@@ -4,8 +4,8 @@
     <title>Student ToDo</title>
 </head>
 <body>
-    <h1>📝 Student ToDo</h1>
-    <a href="{% url 'create_task' %}">➕ Yangi vazifa</a>
+    <h1> Student ToDo</h1>
+    <a href="{% url 'create_task' %}"> Yangi vazifa</a>
     <hr>
 
     {% if tasks %}
@@ -13,10 +13,10 @@
         {% for task in tasks %}
             <li>
                 <b>{{ task.title }}</b> —
-                {% if task.is_completed %}✅ Bajarilgan{% else %}❌ Bajarilmagan{% endif %}<br>
+                {% if task.is_completed %} Bajarilgan{% else %} Bajarilmagan{% endif %}<br>
                 {{ task.description }}<br>
-                <a href="{% url 'update_task' task.id %}">✏️ Tahrirlash</a> |
-                <a href="{% url 'delete_task' task.id %}">🗑️ O‘chirish</a>
+                <a href="{% url 'update_task' task.id %}"> Tahrirlash</a> |
+                <a href="{% url 'delete_task' task.id %}"> O‘chirish</a>
             </li>
             <hr>
         {% endfor %}
